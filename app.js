@@ -1,105 +1,180 @@
-const commons=(file)=>`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=1200`;
-const data={
-tunis:{kind:"مدينة تونسية",name:"تونس العاصمة",label:"العاصمة",img:"https://www.annahar.com/Library/Images/Uploaded%20Images/2024/04/03/Hussein/%D8%B3%D9%8A%D8%AF%D9%8A%205.jpg",alt:"مشهد معماري",intro:"مدينة تجمع بين عبق التاريخ وحركة الحياة اليومية، وهي نقطة انطلاق رائعة للتعرّف على تونس.",sections:[["ماذا تكتشف؟","تجوّل في أزقة المدينة العتيقة وأسواقها، وشاهد الأبواب التقليدية والمباني التاريخية."],["نصيحة للزيارة","ارتدِ حذاءً مريحًا للمشي، وخذ وقتك في التجوّل واحترم خصوصية السكان."],["ماذا تتذوّق؟","جرّب البريك أو اللبلابي والحلويات التونسية في الأسواق التقليدية."]],tags:["مدينة عتيقة","ثقافة","أسواق"]},
-sousse:{kind:"مدينة تونسية",name:"سوسة",label:"عروس الساحل",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Sousse%20medina.jpg?width=1400",alt:"ساحل متوسطي",intro:"وجهة ساحلية تجمع بين البحر والمدينة التاريخية وأجواء العطلات.",sections:[["ماذا تكتشف؟","استكشف المدينة القديمة والأسواق، ثم استمتع بالمشي على الواجهة البحرية."],["نصيحة للزيارة","في الصيف، خطط للأنشطة الخارجية صباحًا أو قرب الغروب."],["ماذا تتذوّق؟","تعرّف على أطباق السمك والكسكسي بالسمك المشهورة في مناطق الساحل."]],tags:["بحر","تاريخ","مأكولات"]},
-kairouan:{kind:"مدينة تونسية",name:"القيروان",label:"مدينة التاريخ",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9FMo5fUjIo7PcKQm0TyCWsx7oqB30rWTfc93FbbkPeQ&s=10",alt:"عمارة تاريخية",intro:"مدينة عريقة تشتهر بتراثها المعماري وحرفها التقليدية وأجوائها الأصيلة.",sections:[["ماذا تكتشف؟","تعرّف على المعالم التاريخية والأسواق التقليدية وصناعة السجاد."],["نصيحة للزيارة","تحقّق من أوقات زيارة المعالم واحترم قواعد التصوير في المواقع الدينية."],["ماذا تتذوّق؟","جرّب المقروض القيرواني، من أشهر حلويات المدينة."]],tags:["تراث","حرف تقليدية","حلويات"]},
-djerba:{kind:"مدينة تونسية",name:"جزيرة جربة",label:"جزيرة الأحلام",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-RrrjfS2NwrB81ai-e4RfOuL0DqcjdCeeDGJfl-YOlg&s=10",alt:"شاطئ جزيرة",intro:"جزيرة تجمع بين الشواطئ والتراث والأسواق والحرف اليدوية.",sections:[["ماذا تكتشف؟","زر حومة السوق وتعرّف على الحرف المحلية والعمارة المميزة للجزيرة."],["نصيحة للزيارة","خطط للمواصلات بين مناطق الجزيرة واترك وقتًا للراحة على الساحل."],["ماذا تتذوّق؟","جرّب أطباق السمك والأكلات المحلية الموسمية."]],tags:["جزيرة","تراث","شواطئ"]},
-hammamet:{kind:"وجهة ساحلية",name:"شواطئ الحمامات",label:"البحر والرمال",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Hammamet%20Beach.jpg?width=1400",alt:"أمواج البحر",intro:"من الوجهات الساحلية المعروفة لقضاء العطلات والاستمتاع بالشمس والبحر.",sections:[["ماذا تفعل؟","استمتع بالمشي قرب الماء والسباحة في المناطق المسموح بها."],["نصيحة للسلامة","اتبع تعليمات الإنقاذ وتجنب السباحة عند اضطراب البحر واستخدم واقيًا من الشمس."],["متى تزور؟","الصيف مناسب لأجواء الشاطئ؛ تحقق من الطقس قبل الرحلة."]],tags:["سباحة","عطلة","رمال"]},
-sidi:{kind:"وجهة ساحلية",name:"سيدي بوسعيد والمرسى",label:"ألوان المتوسط",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Sidi%20Bou%20Said%2C%20Tunisia%2C%2019%20March%202018%20DSC%208022.jpg?width=1400",alt:"شاطئ مشمس",intro:"منطقة ساحلية قريبة من العاصمة مع إطلالات بحرية وأزقة معروفة بالأبيض والأزرق.",sections:[["ماذا تفعل؟","تجوّل في أزقة سيدي بوسعيد واستمتع بإطلالات البحر، ثم تابع باتجاه المرسى."],["نصيحة للزيارة","اختر حذاءً مريحًا واحترم خصوصية السكان عند التصوير."],["مناسب لمن؟","لمهتمي التصوير والمشي والمقاهي والإطلالات البحرية."]],tags:["تصوير","مشي","إطلالات"]},
-"djerba-beach":{kind:"وجهة ساحلية",name:"شواطئ جربة",label:"هدوء الجزيرة",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Plage%20%C3%A0%20Djerba.jpg?width=1400",alt:"شاطئ جزيرة",intro:"شواطئ جربة تمنح الزائر فرصة للاسترخاء والاستمتاع بالمياه والمناظر الساحلية.",sections:[["ماذا تفعل؟","استمتع بالمشي على الساحل والأنشطة البحرية المتاحة لدى مزودين مرخصين."],["نصيحة للسلامة","تحقق من حالة البحر والخدمات المتوفرة في الشاطئ الذي تختاره."],["أجواء الزيارة","خطط لوقت هادئ صباحًا أو قرب الغروب مع مراعاة حرارة الصيف."]],tags:["استرخاء","بحر","جزيرة"]},
-bizerte:{kind:"وجهة ساحلية",name:"شواطئ بنزرت",label:"شمال تونس",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Old%20port%20of%20Bizerte.jpg?width=1400",alt:"شاطئ المتوسط",intro:"تتميّز بنزرت بموقعها في شمال تونس وبساحل متنوع يستحق الاستكشاف.",sections:[["ماذا تفعل؟","اجمع بين جولة في المدينة وزيارة أحد الشواطئ القريبة بحسب حالة الطقس."],["نصيحة للزيارة","تحقق من الوصول والمرافق المحلية، خاصة للشواطئ البعيدة عن وسط المدينة."],["ماذا تتذوّق؟","ابحث عن الأطباق البحرية والمأكولات المحلية."]],tags:["شمال تونس","ساحل","طبيعة"]},
-couscous:{kind:"من المطبخ التونسي",name:"الكسكسي التونسي",label:"طبق تونسي أصيل",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoH43AG75uAdwRAsYFiDQ-Z-EwcxVGQ69Mmy3nBBQjUH2n3NuqlB96mCQ_&s=10",alt:"طبق طعام",intro:"من أشهر الأطباق التونسية، ويُحضّر بطرق متنوعة حسب المنطقة والموسم والعائلة.",sections:[["ممّ يتكوّن؟","يعتمد عادة على الكسكسي والمرق والخضار، وقد يُقدّم باللحم أو السمك."],["ما الذي يميّزه؟","تختلف التوابل وطريقة التحضير من بيت إلى آخر ومن جهة إلى أخرى."],["نصيحة للتذوّق","اسأل عن النسخة المحلية للطبق، خصوصًا في المناطق الساحلية."]],tags:["طبق رئيسي","تراث","عائلي"]},
-brik:{kind:"من المطبخ التونسي",name:"البريك",label:"مقرمش وشهي",img:"https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1400&q=85",alt:"معجنات محشوة",intro:"مقبلات تونسية معروفة بورقتها الرقيقة والمقرمشة، وغالبًا ما تُقدّم ساخنة.",sections:[["الحشوة","من الحشوات المعروفة البيض والتونة والبقدونس، مع اختلافات حسب الذوق."],["طريقة التقديم","يُقدّم ساخنًا بعد الطهي."],["متى تتذوّقه؟","تجده في المطاعم الشعبية وعلى موائد العائلة، خصوصًا في رمضان."]],tags:["مقبلات","مقرمش","رمضان"]},
-lablabi:{kind:"من المطبخ التونسي",name:"اللبلابي",label:"أكلة شعبية",img:commons('Lablebi Tunisian dish.jpg'),alt:"حساء دافئ",intro:"أكلة شعبية دافئة تعتمد على الحمص والمرق والتوابل، وتُقدّم غالبًا مع الخبز.",sections:[["المكونات الشائعة","حمص مطبوخ ومرق وتوابل مثل الكمون، وقد تضاف الهريسة."],["كيف يُقدّم؟","تختلف طريقة التقديم بين المحلات ويمكن اختيار الإضافات حسب الذوق."],["نصيحة","إذا كنت لا تتحمل الطعام الحار، اطلب تقليل الهريسة."]],tags:["حمص","أكلة شعبية","هريسة"]},
-tajine:{kind:"من المطبخ التونسي",name:"الطاجين التونسي",label:"من المطبخ المنزلي",img:commons('طاجين تونسي باللحم.jpg'),alt:"طبق مطبوخ",intro:"يختلف الطاجين التونسي عن أنواع الطاجين في بلدان أخرى؛ وهو أقرب إلى طبق مخبوز يعتمد على البيض ومكونات متنوعة.",sections:[["مكونات شائعة","قد يحتوي على البيض والجبن والدجاج أو اللحم والبقدونس."],["طريقة التحضير","تُخلط المكونات ثم تُخبز حتى تتماسك."],["نصيحة","اسأل عن مكونات الطبق إذا كانت لديك تفضيلات غذائية."]],tags:["بيض","طبق منزلي","فرن"]},
-"ain-draham":{kind:"مدينة تونسية",name:"عين دراهم",label:"خضرة الجبال",img:commons('Ai 11 (2).jpg'),alt:"مناظر جبلية وغابات في عين دراهم",intro:"تقع عين دراهم في ولاية جندوبة بالشمال الغربي التونسي، وتشتهر بطبيعتها الجبلية وغاباتها وأجوائها الباردة نسبيًا شتاءً.",sections:[["ماذا تكتشف؟","استمتع بمشاهد الغابات والتلال والقرى المحيطة، واكتشف طبيعة المنطقة في جولة هادئة."],["أفضل الأجواء","تتغير المناظر حسب الموسم؛ الشتاء قد يكون باردًا وممطرًا، لذلك تحقق من الطقس قبل الانطلاق."],["نصيحة للزيارة","قد السيارة بحذر على الطرق الجبلية، وخذ معك ملابس مناسبة للبرد." ]],tags:["غابات","جبال","جندوبة"]},
-"tataouine":{kind:"مدينة تونسية",name:"تطاوين",label:"سحر الجنوب",img:commons('Chenini18.jpg'),alt:"قرية شنني الجبلية في منطقة تطاوين",intro:"تشتهر ولاية تطاوين بمشاهد الجنوب الصحراوية والقصور والقرى الجبلية، ومن أشهر معالمها قرية شنني والقصور المحيطة بها.",sections:[["ماذا تكتشف؟","استكشف القرى الجبلية والقصور التقليدية مثل شنني، وتعرّف على العمارة المحلية المتكيفة مع البيئة."],["نصيحة للزيارة","المسافات بين المعالم قد تكون طويلة؛ خطط للنقل والماء والوقاية من الشمس."],["احترام المكان","استأذن السكان قبل تصوير الأشخاص أو الممتلكات الخاصة." ]],tags:["الجنوب التونسي","قصور","تراث"]},
-mechouia:{kind:"من المطبخ التونسي",name:"السلطة المشوية",label:"نكهة الفحم وزيت الزيتون",img:commons('سلطة مشوية تونسية.JPG'),alt:"سلطة مشوية تونسية",intro:"السلطة المشوية من المقبلات التونسية المعروفة، تُحضّر عادة بشواء الفلفل والطماطم والبصل ثم تقطيعها أو هرسها وتتبيلها بزيت الزيتون والثوم والتوابل.",sections:[["المكونات الشائعة","فلفل وطماطم وبصل مشوي، مع الثوم والملح والكروية أو الكمون حسب الوصفة."],["طريقة التقديم","تُقدّم غالبًا باردة أو بدرجة حرارة الغرفة، وقد تزيّن بالتونة أو البيض والزيتون."],["ما الذي يميزها؟","طعم الخضار المشوية مع زيت الزيتون، وتختلف درجة الحرارة والتتبيلة حسب العائلة." ]],tags:["مقبلات","خضار مشوية","مطبخ تونسي"]},
-harissa:{kind:"من المطبخ التونسي",name:"الهريسة العربي",label:"حرارة تونس الأصيلة",img:commons('هريسة عربي دياري تونسية.jpg'),alt:"هريسة تونسية",intro:"الهريسة التونسية معجون حار يُحضّر أساسًا من الفلفل الأحمر المجفف، ويُنكّه عادة بالثوم والملح والكروية أو التوابل المحلية. تُستخدم في الأطباق أو تُقدّم جانبًا مع زيت الزيتون.",sections:[["المكونات المعتادة","فلفل أحمر مجفف وثوم وملح وزيت زيتون وتوابل، مع اختلاف الوصفات بين البيوت والمنتجين."],["كيف تُستخدم؟","تضاف بكمية صغيرة إلى اللبلابي والكسكسي والسندويتشات والصلصات."],["نصيحة","الهريسة قد تكون شديدة الحرارة؛ أضفها تدريجيًا حسب ذوقك." ]],tags:["فلفل أحمر","مكوّن تونسي","حار"]},
-tabouna:{kind:"من المطبخ التونسي",name:"خبز الطابونة",label:"خبز تقليدي تونسي",img:commons('Pain Tabouna, Lamta Tunisie, mai 2013.jpg'),alt:"خبز الطابونة التونسي",intro:"خبز الطابونة خبز تونسي تقليدي ارتبط باسم الفرن الذي يُخبز فيه. يتميز عادة بقشرة محمّرة ورائحة خبز طازج، وتختلف شكله ومكوناته قليلًا حسب المنطقة والوصفة.",sections:[["طريقة الخَبز","يُخبز تقليديًا في فرن طابونة ساخن، ما يمنحه قوامًا ونكهة مميزين."],["كيف يُقدّم؟","يؤكل مع زيت الزيتون والهريسة، أو يُستخدم للسندويتشات ومرافقة الأطباق التونسية."],["معلومة","توجد صور توثيقية لخبز الطابونة وأفرانه في مجموعات صور تراث المطبخ التونسي." ]],tags:["خبز تقليدي","فرن طابونة","تراث غذائي"]},
-esperance:{kind:"كرة القدم التونسية",name:"الترجي الرياضي التونسي",label:"تأسس سنة 1919",img:'https://assets.footylogos.com/logos/esperance-sportive-de-tunis/esperance-sportive-de-tunis-logo-footylogos.svg',alt:"شعار الترجي الرياضي التونسي",intro:"الترجي الرياضي التونسي من أبرز الأندية التونسية، تأسس عام 1919 وتُعرف ألوانه التقليدية بالأحمر والأصفر.",sections:[["المدينة","تونس العاصمة."],["الألوان","الأحمر والأصفر."],["معلومة","للتفاصيل الحديثة حول الفريق والمباريات، راجع الموقع الرسمي للنادي أو الجامعة التونسية لكرة القدم."]],tags:["تونس","أحمر وأصفر","كرة قدم"]},
-"club-africain":{kind:"كرة القدم التونسية",name:"النادي الإفريقي",label:"نادي عريق من العاصمة",img:'https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Club%20Africain%20officiel.png?width=900',alt:"شعار النادي الإفريقي",intro:"النادي الإفريقي من الأندية التاريخية في تونس، ويقع مقره بالعاصمة وتُعرف ألوانه التقليدية بالأحمر والأبيض.",sections:[["المدينة","تونس العاصمة."],["الألوان","الأحمر والأبيض."],["معلومة","تُعد جماهيره جزءًا بارزًا من ثقافة كرة القدم التونسية."]],tags:["تونس","أحمر وأبيض","كرة قدم"]},
-etoile:{kind:"كرة القدم التونسية",name:"النجم الرياضي الساحلي",label:"نادي سوسة",img:'https://assets.footylogos.com/logos/etoile-sportive-du-sahel/etoile-sportive-du-sahel-logo-footylogos.svg',alt:"شعار النجم الرياضي الساحلي",intro:"النجم الرياضي الساحلي نادٍ تأسس سنة 1925 ومقره سوسة، وله حضور بارز في كرة القدم التونسية والإفريقية.",sections:[["المدينة","سوسة."],["تاريخ التأسيس","1925."],["معلومة","يمكن متابعة أخباره وبياناته الحديثة عبر قنوات النادي الرسمية."]],tags:["سوسة","الساحل","كرة قدم"]},
-css:{kind:"كرة القدم التونسية",name:"النادي الرياضي الصفاقسي",label:"نادي صفاقس",img:'https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Club%20Sportif%20Sfaxien.png?width=900',alt:"شعار النادي الرياضي الصفاقسي",intro:"النادي الرياضي الصفاقسي أحد الأندية المعروفة في تونس، ومقره مدينة صفاقس، ويرتبط تقليديًا باللونين الأبيض والأسود.",sections:[["المدينة","صفاقس."],["الألوان","الأبيض والأسود."],["معلومة","للحصول على أخبار حديثة، راجع الموقع الرسمي للنادي أو الجامعة التونسية لكرة القدم."]],tags:["صفاقس","أبيض وأسود","كرة قدم"]}
-};
+/* دليل تونس — تفاعل الواجهة: لغات، وضع داكن، بحث، مفضلة، خريطة، طقس، صور ويكيبيديا */
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var LS={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+var root=document.body.getAttribute('data-root')||'';
+var lang=document.documentElement.lang||'ar';
+var I18N=window.__I18N||{};
+var tr=function(a){return (a&&(a[lang==='fr'?1:lang==='en'?2:0]))||(a&&a[0])||''};
 
-const galleryPhotos={
- tunis:[
-  [commons('Tunis Medina.jpg'),'أزقة المدينة العتيقة','صورة فوتوغرافية لأزقة المدينة العتيقة في تونس.'],
-  [commons('Bab El Bhar, Tunis.jpg'),'باب البحر','بوابة تاريخية تفصل بين المدينة العتيقة والمدينة الأوروبية.'],
-  [commons('Bab El Bhar - Tunis.jpg'),'باب فرنسا','منظر فوتوغرافي لمعْلم باب البحر في العاصمة.']],
- sousse:[
-  [commons('Sousse medina.jpg'),'المدينة العتيقة','منظر فوق المدينة العتيقة من جهة الرباط.'],
-  [commons('Medina of Sousse, Sousse Governorate, Tunisia, January 2024 - Ribat Fortress.jpg'),'رباط سوسة','صورة فوتوغرافية للرباط التاريخي في سوسة.'],
-  [commons('Medina of Sousse, Sousse Governorate, Tunisia, January 2024 - Fortress Ribat.jpg'),'أسوار الرباط','تفاصيل من الحصن التاريخي في المدينة.']],
- kairouan:[
-  [commons('Great Mosque of Kairouan, Tunisia.jpg'),'جامع عقبة بن نافع','الواجهة الجنوبية لجامع القيروان الكبير.'],
-  [commons('Great Mosque of Kairouan - view from above.jpg'),'الجامع من الأعلى','منظر علوي للجامع الكبير في القيروان.'],
-  [commons('The Great Mosque of Kairouan, eastern portico of the courtyard.jpg'),'أروقة الصحن','أعمدة وأروقة صحن جامع عقبة بن نافع.']],
- djerba:[
-  [commons('Plage à Djerba.jpg'),'شاطئ جربة','صورة فوتوغرافية لشاطئ في جزيرة جربة.'],
-  [commons('Beach at Djerba.jpg'),'الرمال والبحر','مشهد شاطئي في جربة.'],
-  [commons('Djerba plage.jpg'),'ساحل الجزيرة','صورة أخرى لساحل جربة.']],
- hammamet:[
-  [commons('Hammamet Beach.jpg'),'شاطئ الحمامات','شاطئ الحمامات في فصل الشتاء.'],
-  [commons('Beach in Hammamet.jpg'),'شاطئ الحمامات صيفًا','صورة لشاطئ الحمامات في صباح صيفي.'],
-  [commons('Hammamet main beach.jpg'),'الشاطئ الرئيسي','مشهد للشاطئ الرئيسي في الحمامات.']],
- sidi:[
-  [commons('Sidi Bou Said, Tunisia, 19 March 2018 DSC 8022.jpg'),'سيدي بوسعيد وإطلالة الخليج','مشهد فوتوغرافي للقرية وإطلالتها البحرية.'],
-  [commons('View from Sidi Bou Said.JPG'),'خليج تونس من الأعلى','إطلالة على خليج تونس من سيدي بوسعيد.'],
-  [commons('Sidi bou said port.jpg'),'ميناء سيدي بوسعيد','مشهد بانورامي للميناء والخليج.']],
- "djerba-beach":[
-  [commons('Plage à Djerba.jpg'),'شاطئ جربة','شاطئ من شواطئ الجزيرة.'],
-  [commons('Beach at Djerba.jpg'),'الرمال الساحلية','مشهد شاطئي من جربة.'],
-  [commons('Djerba plage.jpg'),'مياه المتوسط','ساحل جربة ومياهه.']],
- bizerte:[
-  [commons('Old port of Bizerte.jpg'),'الميناء القديم','منظر للميناء القديم في بنزرت.'],
-  [commons('The old port of Bizerte 01.jpg'),'قوارب الميناء','صورة فوتوغرافية للميناء القديم.'],
-  [commons('Bizerte port.jpg'),'مدخل الميناء','مدخل الميناء القديم قرب القصبة.']],
- couscous:[
-  [commons('Tunisian Couscous.jpg'),'الكسكسي التونسي','طبق كسكسي تونسي تقليدي.'],
-  [commons('Tunisian couscous.jpg'),'كسكسي بالدجاج','صورة طبق كسكسي تونسي بالدجاج.'],
-  [commons('Tunisian Couscous Mhakkek.JPG'),'كسكسي محكّك','نوع تونسي من الكسكسي.']],
- brik:[
-  [commons('Tunisian brik or birik.jpg'),'البريك التونسي','صورة للبريك التونسي المحشو.'],
-  [commons('Tunisian Briks.JPG'),'بريك على الطريقة التونسية','صورة لبريك تونسي من إعداد مصوّر مستقل.'],
-  [commons('Brik photo 1 بريك.jpg'),'البريك','صورة فوتوغرافية لطبق البريك في تونس.']],
- lablabi:[
-  [commons('Lablebi Tunisian dish.jpg'),'اللبلابي التونسي','صورة موثقة لطبق اللبلابي التونسي.'],
-  [commons('Lablabi 1.JPG'),'اللبلابي بالحمص','طبق لبلابي تونسي بالحمص والتوابل.'],
-  [commons('Lablabi 3.JPG'),'اللبلابي التقليدي','صورة أخرى لطبق اللبلابي التونسي.']],
- tajine:[
-  [commons('طاجين تونسي باللحم.jpg'),'الطاجين التونسي باللحم','طاجين تونسي باللحم والبيض والبقدونس.'],
-  [commons('Tajine tunisien.JPG'),'الطاجين التونسي المخبوز','صورة ثانية لطاجين تونسي مخبوز.'],
-  [commons('طاجين تونسي.JPG'),'طاجين تونسي تقليدي','طبق طاجين تونسي مصوّر.']],
- "ain-draham":[
-  [commons('Ai 11 (2).jpg'),'مشاهد عين دراهم','صورة فوتوغرافية من مدينة عين دراهم.'],
-  [commons('Ai 15.jpg'),'الطبيعة الجبلية','مناظر طبيعية في منطقة عين دراهم.'],
-  [commons('Ai 16.jpg'),'خضرة الشمال الغربي','مشهد من مجموعة صور عين دراهم.']],
- tataouine:[
-  [commons('Chenini18.jpg'),'قرية شنني','قرية جبلية في ولاية تطاوين.'],
-  [commons('Chenini 8583.jpg'),'العمارة الجبلية','منازل تقليدية في قرية شنني.'],
-  [commons('Ksar Chenini 016.jpg'),'قصر شنني','معلم من القصور التقليدية في الجنوب التونسي.']],
- mechouia:[
-  [commons('سلطة مشوية تونسية.JPG'),'السلطة المشوية','طبق تونسي من الخضار المشوية.'],
-  [commons('Salade Mechouia au thon.jpg'),'سلطة مشوية بالتونة','نسخة مزينة بالتونة.'],
-  [commons('Préparation de la salade mechouia sur feu, Tunisie 2025 (01).jpg'),'شواء الخضار','صورة توثّق تحضير السلطة المشوية.']],
- harissa:[
-  [commons('هريسة عربي دياري تونسية.jpg'),'الهريسة العربي الدياري','صورة موثقة للهريسة العربية التونسية.'],
-  [commons('Harissa in a jar (vertical).jpg'),'الهريسة في وعاء','صورة للهريسة كمعجون فلفل حار.'],
-  [commons('Amazigh tunisian woman prepering hot red pepper to make Harrisa.jpg'),'تحضير الفلفل للهريسة','صورة توثق تحضير الفلفل الأحمر للهريسة.']],
- tabouna:[
-  [commons('Pain Tabouna, Lamta Tunisie, mai 2013.jpg'),'خبز الطابونة','خبز تقليدي تونسي من لَمطة.'],
-  [commons('Tabouna bread Kairouan.jpg'),'طابونة القيروان','خبز طابونة مصوّر في القيروان.'],
-  [commons('Tabouna oven.JPG'),'فرن الطابونة','فرن تقليدي يُستخدم لخبز الطابونة.']],
- esperance:[['https://assets.footylogos.com/logos/esperance-sportive-de-tunis/esperance-sportive-de-tunis-logo-footylogos.svg','الشعار الحالي للترجي','شعار النادي بالألوان الرسمية.']],
- 'club-africain':[[commons('Logo Club Africain officiel.png'),'شعار النادي الإفريقي','شعار النادي.'],[commons('Club africain.logo.png'),'شعار تاريخي','نسخة متاحة من شعار النادي.']],
- etoile:[['https://assets.footylogos.com/logos/etoile-sportive-du-sahel/etoile-sportive-du-sahel-logo-footylogos.svg','الشعار الحالي للنجم الساحلي','شعار النادي بالألوان الرسمية.']],
- css:[[commons('Logo Club Sportif Sfaxien.png'),'شعار النادي الصفاقسي','شعار النادي.']]
+/* ---------- اللغة ---------- */
+var titleMeta=$('meta[name="tn-title"]'),arTitle=document.title;
+function applyLang(l){
+  lang=l;var d=document.documentElement;d.lang=l;d.dir=l==='ar'?'rtl':'ltr';LS.set('tn_lang',l);
+  $$('.t').forEach(function(el){
+    if(el.dataset.ar===undefined)el.dataset.ar=el.textContent;
+    var v=l==='ar'?el.dataset.ar:(el.dataset[l]||el.dataset.ar);el.textContent=v;
+  });
+  $$('.seg button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l)});
+  var si=$('#siteSearch');if(si)si.placeholder=si.dataset['ph'+l.charAt(0).toUpperCase()+l.slice(1)]||si.placeholder;
+  $$('.langnote').forEach(function(n){n.hidden=l==='ar'});
+  if(titleMeta){document.title=l==='ar'?arTitle:(titleMeta.dataset[l]||arTitle)}
+  updateCount();$$('[data-weather]').forEach(renderWeather);refreshPopups();
+}
+$$('.seg button').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang)})});
 
-};
+/* ---------- الوضع الداكن والقائمة ---------- */
+var tt=$('#themeToggle');
+if(tt)tt.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;LS.set('tn_theme',n)});
+var mt=$('#menuToggle'),nav=$('#mainNav');
+if(mt&&nav){mt.addEventListener('click',function(){var o=nav.classList.toggle('open');mt.setAttribute('aria-expanded',o)});$$('a',nav).forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})})}
+var toTop=$('#toTop');
+if(toTop){window.addEventListener('scroll',function(){toTop.hidden=window.scrollY<700},{passive:true});toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})})}
 
-function searchSetup(){const input=document.querySelector("#siteSearch");if(!input)return;const cards=[...document.querySelectorAll(".searchable")],count=document.querySelector("#resultCount"),filters=[...document.querySelectorAll(".filter")];let type="all";function update(){let q=input.value.trim().toLocaleLowerCase("ar"),n=0;cards.forEach(c=>{let ok=(!q||(c.innerText+" "+c.dataset.search).toLocaleLowerCase("ar").includes(q))&&(type==="all"||c.dataset.type===type);c.hidden=!ok;if(ok)n++});count.textContent=(q||type!=="all")?`وجدنا ${n} نتيجة`:"تصفّح دليل تونس";document.querySelectorAll(".section,.beach-band").forEach(s=>{let a=[...s.querySelectorAll(".searchable")];if(a.length)s.hidden=a.every(c=>c.hidden)})}input.addEventListener("input",update);document.querySelector("#clearSearch").addEventListener("click",()=>{input.value="";type="all";filters.forEach(b=>b.classList.toggle("selected",b.dataset.filter==="all"));update();input.focus()});filters.forEach(b=>b.addEventListener("click",()=>{type=b.dataset.filter;filters.forEach(x=>x.classList.toggle("selected",x===b));update()}))}
-function detailsSetup(){const target=document.querySelector("#detailContent");if(!target)return;const id=new URLSearchParams(location.search).get("id"),d=data[id];if(!d){target.innerHTML='<div class="notfound"><h1>لم نعثر على هذه الصفحة</h1><p>ارجع إلى الدليل واختر وجهة أخرى.</p><a class="btn" href="index.html">العودة للرئيسية ←</a></div>';return}document.title=d.name+" | تونس — اكتشف جمالها";target.innerHTML=`<a class="back" href="index.html">← العودة إلى الدليل</a><article class="detail-card"><div class="detail-cover"><img src="${d.img}" alt="${d.alt}"><div class="detail-shade"></div><div class="detail-heading"><span class="kicker">${d.kind}</span><h1>${d.name}</h1><span>${d.label}</span></div></div><div class="detail-copy"><p class="detail-intro">${d.intro}</p><section class="photo-gallery" aria-label="معرض صور ${d.name}"><div class="gallery-title"><div><span class="kicker">شاهد التفاصيل</span><h2>استكشف بالصور</h2></div><span class="gallery-count">${(galleryPhotos[id]||[]).length} صور</span></div><div class="gallery-grid">${(galleryPhotos[id]||[]).map((g,i)=>`<button class="gallery-item" type="button" data-gallery-index="${i}" aria-label="عرض صورة ${g[1]}"><img loading="lazy" src="${g[0]}" alt="${g[1]}" onerror="this.closest('button').classList.add('image-failed')"><span class="gallery-caption"><strong>${g[1]}</strong><small>${g[2]}</small></span><span class="gallery-zoom" aria-hidden="true">＋</span></button>`).join("")}</div></section><div class="detail-sections">${d.sections.map(s=>`<section class="info"><h2>${s[0]}</h2><p>${s[1]}</p></section>`).join("")}</div><div class="tags">${d.tags.map(t=>`<span>${t}</span>`).join("")}</div><a class="btn" href="index.html#explore">اكتشف المزيد من تونس ←</a></div></article><div class="gallery-lightbox" id="galleryLightbox" hidden role="dialog" aria-modal="true" aria-label="عرض الصورة"><button type="button" class="lightbox-close" aria-label="إغلاق">×</button><button type="button" class="lightbox-prev" aria-label="الصورة السابقة">‹</button><figure><img src="" alt=""><figcaption></figcaption></figure><button type="button" class="lightbox-next" aria-label="الصورة التالية">›</button></div>`}
-function gallerySetup(){const box=document.querySelector("#galleryLightbox");if(!box)return;const id=new URLSearchParams(location.search).get("id"),items=galleryPhotos[id]||[];let current=0;const img=box.querySelector("figure img"),cap=box.querySelector("figcaption");function show(i){current=(i+items.length)%items.length;img.src=items[current][0];img.alt=items[current][1];cap.textContent=items[current][1]+" — "+items[current][2];box.hidden=false;document.body.classList.add("lightbox-open");box.querySelector(".lightbox-close").focus()}function close(){box.hidden=true;document.body.classList.remove("lightbox-open")}document.querySelectorAll("[data-gallery-index]").forEach(b=>b.addEventListener("click",()=>show(Number(b.dataset.galleryIndex))));box.querySelector(".lightbox-close").addEventListener("click",close);box.querySelector(".lightbox-prev").addEventListener("click",()=>show(current-1));box.querySelector(".lightbox-next").addEventListener("click",()=>show(current+1));box.addEventListener("click",e=>{if(e.target===box)close()});document.addEventListener("keydown",e=>{if(box.hidden)return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")show(current+1);if(e.key==="ArrowRight")show(current-1)})}
-document.addEventListener("DOMContentLoaded",()=>{searchSetup();detailsSetup();gallerySetup();const t=document.querySelector("#menuToggle"),n=document.querySelector("#mainNav");t?.addEventListener("click",()=>n.classList.toggle("open"));n?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>n.classList.remove("open")))});
+/* ---------- المفضلة ---------- */
+var favs=[];try{favs=JSON.parse(LS.get('tn_fav')||'[]')}catch(e){favs=[]}
+function saveFavs(){LS.set('tn_fav',JSON.stringify(favs))}
+function paintFavs(){
+  $$('[data-fav]').forEach(function(b){var on=favs.indexOf(b.dataset.fav)>-1;b.classList.toggle('on',on);b.textContent=on?'♥':'♡';b.setAttribute('aria-pressed',on)});
+  $$('.favcount').forEach(function(c){c.textContent=favs.length});
+}
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-fav]');if(!b)return;e.preventDefault();
+  var k=b.dataset.fav,i=favs.indexOf(k);if(i>-1)favs.splice(i,1);else favs.push(k);
+  saveFavs();paintFavs();if(state.type==='fav')update();
+});
+
+/* ---------- البحث والفلاتر ---------- */
+var norm=function(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[ً-ٰٟ̀-ͯ]/g,'').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,' ').trim()};
+var state={q:'',type:'all',region:'all',cat:'all'};
+var items=$$('.searchable'),input=$('#siteSearch'),countEl=$('#resultCount'),noRes=$('#noResults');
+items.forEach(function(c){c._s=norm(c.innerText+' '+(c.dataset.search||''))});
+var lastVisible=0;
+function active(){return !!(state.q||state.type!=='all'||state.region!=='all'||state.cat!=='all')}
+function update(){
+  if(!input)return;var q=norm(state.q),n=0;
+  items.forEach(function(c){
+    var ok=(!q||c._s.indexOf(q)>-1)&&
+      (state.type==='all'||(state.type==='fav'?favs.indexOf(c.dataset.key)>-1:c.dataset.type===state.type))&&
+      (state.region==='all'||(c.dataset.region||'').split(' ').indexOf(state.region)>-1)&&
+      (state.cat==='all'||c.dataset.type!=='food'||c.dataset.cat===state.cat);
+    c.hidden=!ok;if(ok)n++;
+  });
+  lastVisible=n;
+  $$('[data-section]').forEach(function(s){
+    var has=$$('.searchable',s).some(function(c){return !c.hidden});
+    if(s.hasAttribute('data-nofilter'))s.hidden=(s.id!=='map')&&(active()&&state.type!=='all'||!!q);
+    else s.hidden=!has;
+  });
+  if(noRes)noRes.hidden=n>0;updateCount();
+}
+function updateCount(){
+  if(!countEl)return;
+  countEl.textContent=active()?(lastVisible+' '+tr(I18N.res_n)):tr(I18N.res_idle);
+}
+if(input){
+  input.addEventListener('input',function(){state.q=input.value;update()});
+  $('#clearSearch').addEventListener('click',function(){input.value='';state.q='';update();input.focus()});
+  $$('.filter').forEach(function(b){b.addEventListener('click',function(){$$('.filter').forEach(function(x){x.classList.remove('selected')});b.classList.add('selected');state.type=b.dataset.filter;update()})});
+  $$('#regionChips .chip').forEach(function(b){b.addEventListener('click',function(){$$('#regionChips .chip').forEach(function(x){x.classList.remove('selected')});b.classList.add('selected');state.region=b.dataset.region;update()})});
+  $$('#catChips .chip').forEach(function(b){b.addEventListener('click',function(){$$('#catChips .chip').forEach(function(x){x.classList.remove('selected')});b.classList.add('selected');state.cat=b.dataset.cat;update()})});
+  var fl=$('[data-favlink]');
+  function showFavs(){var f=$('.filter[data-filter="fav"]');if(f)f.click();var e=$('#explore');if(e)e.scrollIntoView({behavior:'smooth'})}
+  if(fl)fl.addEventListener('click',function(e){e.preventDefault();showFavs()});
+  if(/[?&]fav=1/.test(location.search))setTimeout(showFavs,50);
+}
+
+/* ---------- صور ويكيبيديا (احتياطي عند غياب الصورة) ---------- */
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);fetchWiki(e.target)}})},{rootMargin:'300px'}):null;
+function setLoaded(img){img.classList.add('loaded')}
+function fetchWiki(img){
+  var t=img.dataset.wiki;if(!t||img.dataset.tried)return;img.dataset.tried='1';
+  var key='tn_w2:'+t,c=LS.get(key);
+  if(c){if(c!=='-')useSrc(img,c);return}
+  fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t.replace(/ /g,'_')),{headers:{'Accept':'application/json'}})
+   .then(function(r){return r.ok?r.json():null}).then(function(j){
+     var u='-';
+     if(j&&j.type!=='disambiguation'&&j.thumbnail&&j.thumbnail.source){
+       u=j.thumbnail.source;var w=j.originalimage&&j.originalimage.width||0;
+       if(w>=900)u=u.replace(/\/\d+px-/,'/900px-');else if(j.originalimage&&j.originalimage.source&&!/\.svg$/i.test(j.originalimage.source))u=j.originalimage.source;
+     }
+     LS.set(key,u);if(u!=='-')useSrc(img,u);
+   }).catch(function(){});
+}
+function useSrc(img,u){img.onload=function(){setLoaded(img)};img.onerror=function(){img.remove()};img.src=u}
+$$('.media img').forEach(function(img){
+  img.addEventListener('load',function(){setLoaded(img)});
+  img.addEventListener('error',function(){
+    img.removeAttribute('src');
+    if(img.dataset.wiki&&!img.dataset.tried)fetchWiki(img);else img.remove();
+  });
+  if(img.getAttribute('src')){if(img.complete&&img.naturalWidth)setLoaded(img)}
+  else if(img.dataset.wiki){if(io&&!img.closest('.detail-cover'))io.observe(img);else fetchWiki(img)}
+});
+
+/* ---------- الخريطة ---------- */
+var markers=[],bigMap=null;
+function popupHTML(p){return '<b>'+tr(p.n)+'</b><br><a href="'+root+p.href+'">'+tr(I18N.more)+' →</a>'}
+function refreshPopups(){markers.forEach(function(m){m.marker.setPopupContent(popupHTML(m.p))})}
+function tiles(map){L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(map)}
+function initBig(){
+  var el=$('#bigMap');if(!el||bigMap)return;
+  if(typeof L==='undefined'){el.innerHTML='<p style="padding:20px">…</p>';return}
+  bigMap=L.map(el,{scrollWheelZoom:false}).fitBounds([[30.2,7.5],[37.4,11.6]]);tiles(bigMap);
+  (window.__PINS||[]).forEach(function(p){
+    var ic=L.divIcon({className:'',html:'<div class="pin '+p.t+'"></div>',iconSize:[14,14],iconAnchor:[7,7]});
+    var m=L.marker([p.la,p.ln],{icon:ic}).bindPopup(popupHTML(p)).addTo(bigMap);markers.push({marker:m,p:p});
+  });
+  $$('[data-pin]').forEach(function(cb){cb.addEventListener('change',function(){markers.forEach(function(m){if(m.p.t===cb.dataset.pin){cb.checked?m.marker.addTo(bigMap):bigMap.removeLayer(m.marker)}})})});
+  bigMap.on('focus',function(){bigMap.scrollWheelZoom.enable()});
+}
+function initMini(){
+  var el=$('#miniMap');if(!el||typeof L==='undefined')return;
+  var la=+el.dataset.lat,ln=+el.dataset.lng,m=L.map(el,{scrollWheelZoom:false}).setView([la,ln],9);tiles(m);
+  L.marker([la,ln]).addTo(m).bindPopup(el.dataset.name);
+}
+function mapsReady(){
+  var el=$('#bigMap');
+  if(el){if(io){var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();initBig()}},{rootMargin:'300px'});o.observe(el)}else initBig()}
+  initMini();
+}
+
+/* ---------- الطقس (Open-Meteo) ---------- */
+var WC=[[[0],'☀️',['صافٍ','Dégagé','Clear']],[[1,2,3],'⛅',['غائم جزئيًا','Nuageux','Partly cloudy']],[[45,48],'🌫️',['ضباب','Brouillard','Fog']],[[51,53,55,56,57],'🌦️',['رذاذ','Bruine','Drizzle']],[[61,63,65,66,67,80,81,82],'🌧️',['مطر','Pluie','Rain']],[[71,73,75,77,85,86],'❄️',['ثلج','Neige','Snow']],[[95,96,99],'⛈️',['عاصفة رعدية','Orage','Thunderstorm']]];
+function wc(code){for(var i=0;i<WC.length;i++)if(WC[i][0].indexOf(code)>-1)return WC[i];return [[],'🌡️',['—','—','—']]}
+function renderWeather(el){
+  var b=$('.w-body',el),d=el._data;if(!d){return}
+  var c=wc(d.current.weather_code),loc=lang==='ar'?'ar-TN':lang;
+  var days=d.daily.time.map(function(t,i){var w=wc(d.daily.weather_code[i]);var n=new Date(t+'T12:00:00').toLocaleDateString(loc,{weekday:'short'});return '<div>'+n+'<br>'+w[1]+'<br><b>'+Math.round(d.daily.temperature_2m_max[i])+'°</b> / '+Math.round(d.daily.temperature_2m_min[i])+'°</div>'}).join('');
+  b.innerHTML='<div class="w-now"><span>'+c[1]+'</span><span>'+Math.round(d.current.temperature_2m)+'°C<br><small>'+tr(c[2])+'</small></span></div><div class="w-days">'+days+'</div>';
+}
+function initWeather(){
+  $$('[data-weather]').forEach(function(el){
+    var u='https://api.open-meteo.com/v1/forecast?latitude='+el.dataset.lat+'&longitude='+el.dataset.lng+'&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=3';
+    fetch(u).then(function(r){return r.json()}).then(function(d){if(!d.current)throw 0;el._data=d;renderWeather(el)})
+     .catch(function(){$('.w-body',el).textContent=tr(I18N.wFail)||'—'});
+  });
+}
+
+/* ---------- معرض الصور والمشاركة ---------- */
+var lb=$('#lightbox'),gi=$$('.gallery-item'),cur=0;
+function showLb(i){cur=(i+gi.length)%gi.length;var b=gi[cur];$('img',lb).src=b.dataset.src;$('figcaption',lb).textContent=b.dataset.title+' — '+b.dataset.desc;lb.hidden=false;document.body.classList.add('lb-open')}
+function closeLb(){lb.hidden=true;document.body.classList.remove('lb-open')}
+if(lb&&gi.length){
+  gi.forEach(function(b,i){b.addEventListener('click',function(){showLb(i)})});
+  $('.lb-close',lb).addEventListener('click',closeLb);$('.lb-prev',lb).addEventListener('click',function(){showLb(cur-1)});$('.lb-next',lb).addEventListener('click',function(){showLb(cur+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')showLb(cur+(document.dir==='rtl'?1:-1));if(e.key==='ArrowRight')showLb(cur+(document.dir==='rtl'?-1:1))});
+}
+function toast(m){var t=document.createElement('div');t.textContent=m;t.style.cssText='position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#102c49;color:#fff;padding:8px 18px;border-radius:99px;z-index:60;font-weight:700';document.body.appendChild(t);setTimeout(function(){t.remove()},2200)}
+$$('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+  var data={title:document.title,url:location.href};
+  if(navigator.share){navigator.share(data).catch(function(){})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){toast(tr(I18N.copied))})}
+})});
+
+/* ---------- بدء التشغيل ---------- */
+paintFavs();applyLang(LS.get('tn_lang')||'ar');update();initWeather();
+if(document.readyState==='complete')mapsReady();else window.addEventListener('load',mapsReady);
+})();

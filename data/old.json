@@ -1,0 +1,895 @@
+{
+ "data": {
+  "tunis": {
+   "kind": "مدينة تونسية",
+   "name": "تونس العاصمة",
+   "label": "العاصمة",
+   "img": "https://www.annahar.com/Library/Images/Uploaded%20Images/2024/04/03/Hussein/%D8%B3%D9%8A%D8%AF%D9%8A%205.jpg",
+   "alt": "مشهد معماري",
+   "intro": "مدينة تجمع بين عبق التاريخ وحركة الحياة اليومية، وهي نقطة انطلاق رائعة للتعرّف على تونس.",
+   "sections": [
+    [
+     "ماذا تكتشف؟",
+     "تجوّل في أزقة المدينة العتيقة وأسواقها، وشاهد الأبواب التقليدية والمباني التاريخية."
+    ],
+    [
+     "نصيحة للزيارة",
+     "ارتدِ حذاءً مريحًا للمشي، وخذ وقتك في التجوّل واحترم خصوصية السكان."
+    ],
+    [
+     "ماذا تتذوّق؟",
+     "جرّب البريك أو اللبلابي والحلويات التونسية في الأسواق التقليدية."
+    ]
+   ],
+   "tags": [
+    "مدينة عتيقة",
+    "ثقافة",
+    "أسواق"
+   ]
+  },
+  "sousse": {
+   "kind": "مدينة تونسية",
+   "name": "سوسة",
+   "label": "عروس الساحل",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sousse%20medina.jpg?width=1400",
+   "alt": "ساحل متوسطي",
+   "intro": "وجهة ساحلية تجمع بين البحر والمدينة التاريخية وأجواء العطلات.",
+   "sections": [
+    [
+     "ماذا تكتشف؟",
+     "استكشف المدينة القديمة والأسواق، ثم استمتع بالمشي على الواجهة البحرية."
+    ],
+    [
+     "نصيحة للزيارة",
+     "في الصيف، خطط للأنشطة الخارجية صباحًا أو قرب الغروب."
+    ],
+    [
+     "ماذا تتذوّق؟",
+     "تعرّف على أطباق السمك والكسكسي بالسمك المشهورة في مناطق الساحل."
+    ]
+   ],
+   "tags": [
+    "بحر",
+    "تاريخ",
+    "مأكولات"
+   ]
+  },
+  "kairouan": {
+   "kind": "مدينة تونسية",
+   "name": "القيروان",
+   "label": "مدينة التاريخ",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9FMo5fUjIo7PcKQm0TyCWsx7oqB30rWTfc93FbbkPeQ&s=10",
+   "alt": "عمارة تاريخية",
+   "intro": "مدينة عريقة تشتهر بتراثها المعماري وحرفها التقليدية وأجوائها الأصيلة.",
+   "sections": [
+    [
+     "ماذا تكتشف؟",
+     "تعرّف على المعالم التاريخية والأسواق التقليدية وصناعة السجاد."
+    ],
+    [
+     "نصيحة للزيارة",
+     "تحقّق من أوقات زيارة المعالم واحترم قواعد التصوير في المواقع الدينية."
+    ],
+    [
+     "ماذا تتذوّق؟",
+     "جرّب المقروض القيرواني، من أشهر حلويات المدينة."
+    ]
+   ],
+   "tags": [
+    "تراث",
+    "حرف تقليدية",
+    "حلويات"
+   ]
+  },
+  "djerba": {
+   "kind": "مدينة تونسية",
+   "name": "جزيرة جربة",
+   "label": "جزيرة الأحلام",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-RrrjfS2NwrB81ai-e4RfOuL0DqcjdCeeDGJfl-YOlg&s=10",
+   "alt": "شاطئ جزيرة",
+   "intro": "جزيرة تجمع بين الشواطئ والتراث والأسواق والحرف اليدوية.",
+   "sections": [
+    [
+     "ماذا تكتشف؟",
+     "زر حومة السوق وتعرّف على الحرف المحلية والعمارة المميزة للجزيرة."
+    ],
+    [
+     "نصيحة للزيارة",
+     "خطط للمواصلات بين مناطق الجزيرة واترك وقتًا للراحة على الساحل."
+    ],
+    [
+     "ماذا تتذوّق؟",
+     "جرّب أطباق السمك والأكلات المحلية الموسمية."
+    ]
+   ],
+   "tags": [
+    "جزيرة",
+    "تراث",
+    "شواطئ"
+   ]
+  },
+  "hammamet": {
+   "kind": "وجهة ساحلية",
+   "name": "شواطئ الحمامات",
+   "label": "البحر والرمال",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammamet%20Beach.jpg?width=1400",
+   "alt": "أمواج البحر",
+   "intro": "من الوجهات الساحلية المعروفة لقضاء العطلات والاستمتاع بالشمس والبحر.",
+   "sections": [
+    [
+     "ماذا تفعل؟",
+     "استمتع بالمشي قرب الماء والسباحة في المناطق المسموح بها."
+    ],
+    [
+     "نصيحة للسلامة",
+     "اتبع تعليمات الإنقاذ وتجنب السباحة عند اضطراب البحر واستخدم واقيًا من الشمس."
+    ],
+    [
+     "متى تزور؟",
+     "الصيف مناسب لأجواء الشاطئ؛ تحقق من الطقس قبل الرحلة."
+    ]
+   ],
+   "tags": [
+    "سباحة",
+    "عطلة",
+    "رمال"
+   ]
+  },
+  "sidi": {
+   "kind": "وجهة ساحلية",
+   "name": "سيدي بوسعيد والمرسى",
+   "label": "ألوان المتوسط",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidi%20Bou%20Said%2C%20Tunisia%2C%2019%20March%202018%20DSC%208022.jpg?width=1400",
+   "alt": "شاطئ مشمس",
+   "intro": "منطقة ساحلية قريبة من العاصمة مع إطلالات بحرية وأزقة معروفة بالأبيض والأزرق.",
+   "sections": [
+    [
+     "ماذا تفعل؟",
+     "تجوّل في أزقة سيدي بوسعيد واستمتع بإطلالات البحر، ثم تابع باتجاه المرسى."
+    ],
+    [
+     "نصيحة للزيارة",
+     "اختر حذاءً مريحًا واحترم خصوصية السكان عند التصوير."
+    ],
+    [
+     "مناسب لمن؟",
+     "لمهتمي التصوير والمشي والمقاهي والإطلالات البحرية."
+    ]
+   ],
+   "tags": [
+    "تصوير",
+    "مشي",
+    "إطلالات"
+   ]
+  },
+  "djerba-beach": {
+   "kind": "وجهة ساحلية",
+   "name": "شواطئ جربة",
+   "label": "هدوء الجزيرة",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Plage%20%C3%A0%20Djerba.jpg?width=1400",
+   "alt": "شاطئ جزيرة",
+   "intro": "شواطئ جربة تمنح الزائر فرصة للاسترخاء والاستمتاع بالمياه والمناظر الساحلية.",
+   "sections": [
+    [
+     "ماذا تفعل؟",
+     "استمتع بالمشي على الساحل والأنشطة البحرية المتاحة لدى مزودين مرخصين."
+    ],
+    [
+     "نصيحة للسلامة",
+     "تحقق من حالة البحر والخدمات المتوفرة في الشاطئ الذي تختاره."
+    ],
+    [
+     "أجواء الزيارة",
+     "خطط لوقت هادئ صباحًا أو قرب الغروب مع مراعاة حرارة الصيف."
+    ]
+   ],
+   "tags": [
+    "استرخاء",
+    "بحر",
+    "جزيرة"
+   ]
+  },
+  "bizerte": {
+   "kind": "وجهة ساحلية",
+   "name": "شواطئ بنزرت",
+   "label": "شمال تونس",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20port%20of%20Bizerte.jpg?width=1400",
+   "alt": "شاطئ المتوسط",
+   "intro": "تتميّز بنزرت بموقعها في شمال تونس وبساحل متنوع يستحق الاستكشاف.",
+   "sections": [
+    [
+     "ماذا تفعل؟",
+     "اجمع بين جولة في المدينة وزيارة أحد الشواطئ القريبة بحسب حالة الطقس."
+    ],
+    [
+     "نصيحة للزيارة",
+     "تحقق من الوصول والمرافق المحلية، خاصة للشواطئ البعيدة عن وسط المدينة."
+    ],
+    [
+     "ماذا تتذوّق؟",
+     "ابحث عن الأطباق البحرية والمأكولات المحلية."
+    ]
+   ],
+   "tags": [
+    "شمال تونس",
+    "ساحل",
+    "طبيعة"
+   ]
+  },
+  "couscous": {
+   "kind": "من المطبخ التونسي",
+   "name": "الكسكسي التونسي",
+   "label": "طبق تونسي أصيل",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoH43AG75uAdwRAsYFiDQ-Z-EwcxVGQ69Mmy3nBBQjUH2n3NuqlB96mCQ_&s=10",
+   "alt": "طبق طعام",
+   "intro": "من أشهر الأطباق التونسية، ويُحضّر بطرق متنوعة حسب المنطقة والموسم والعائلة.",
+   "sections": [
+    [
+     "ممّ يتكوّن؟",
+     "يعتمد عادة على الكسكسي والمرق والخضار، وقد يُقدّم باللحم أو السمك."
+    ],
+    [
+     "ما الذي يميّزه؟",
+     "تختلف التوابل وطريقة التحضير من بيت إلى آخر ومن جهة إلى أخرى."
+    ],
+    [
+     "نصيحة للتذوّق",
+     "اسأل عن النسخة المحلية للطبق، خصوصًا في المناطق الساحلية."
+    ]
+   ],
+   "tags": [
+    "طبق رئيسي",
+    "تراث",
+    "عائلي"
+   ]
+  },
+  "brik": {
+   "kind": "من المطبخ التونسي",
+   "name": "البريك",
+   "label": "مقرمش وشهي",
+   "img": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1400&q=85",
+   "alt": "معجنات محشوة",
+   "intro": "مقبلات تونسية معروفة بورقتها الرقيقة والمقرمشة، وغالبًا ما تُقدّم ساخنة.",
+   "sections": [
+    [
+     "الحشوة",
+     "من الحشوات المعروفة البيض والتونة والبقدونس، مع اختلافات حسب الذوق."
+    ],
+    [
+     "طريقة التقديم",
+     "يُقدّم ساخنًا بعد الطهي."
+    ],
+    [
+     "متى تتذوّقه؟",
+     "تجده في المطاعم الشعبية وعلى موائد العائلة، خصوصًا في رمضان."
+    ]
+   ],
+   "tags": [
+    "مقبلات",
+    "مقرمش",
+    "رمضان"
+   ]
+  },
+  "lablabi": {
+   "kind": "من المطبخ التونسي",
+   "name": "اللبلابي",
+   "label": "أكلة شعبية",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lablebi%20Tunisian%20dish.jpg?width=1200",
+   "alt": "حساء دافئ",
+   "intro": "أكلة شعبية دافئة تعتمد على الحمص والمرق والتوابل، وتُقدّم غالبًا مع الخبز.",
+   "sections": [
+    [
+     "المكونات الشائعة",
+     "حمص مطبوخ ومرق وتوابل مثل الكمون، وقد تضاف الهريسة."
+    ],
+    [
+     "كيف يُقدّم؟",
+     "تختلف طريقة التقديم بين المحلات ويمكن اختيار الإضافات حسب الذوق."
+    ],
+    [
+     "نصيحة",
+     "إذا كنت لا تتحمل الطعام الحار، اطلب تقليل الهريسة."
+    ]
+   ],
+   "tags": [
+    "حمص",
+    "أكلة شعبية",
+    "هريسة"
+   ]
+  },
+  "tajine": {
+   "kind": "من المطبخ التونسي",
+   "name": "الطاجين التونسي",
+   "label": "من المطبخ المنزلي",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B7%D8%A7%D8%AC%D9%8A%D9%86%20%D8%AA%D9%88%D9%86%D8%B3%D9%8A%20%D8%A8%D8%A7%D9%84%D9%84%D8%AD%D9%85.jpg?width=1200",
+   "alt": "طبق مطبوخ",
+   "intro": "يختلف الطاجين التونسي عن أنواع الطاجين في بلدان أخرى؛ وهو أقرب إلى طبق مخبوز يعتمد على البيض ومكونات متنوعة.",
+   "sections": [
+    [
+     "مكونات شائعة",
+     "قد يحتوي على البيض والجبن والدجاج أو اللحم والبقدونس."
+    ],
+    [
+     "طريقة التحضير",
+     "تُخلط المكونات ثم تُخبز حتى تتماسك."
+    ],
+    [
+     "نصيحة",
+     "اسأل عن مكونات الطبق إذا كانت لديك تفضيلات غذائية."
+    ]
+   ],
+   "tags": [
+    "بيض",
+    "طبق منزلي",
+    "فرن"
+   ]
+  },
+  "ain-draham": {
+   "kind": "مدينة تونسية",
+   "name": "عين دراهم",
+   "label": "خضرة الجبال",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ai%2011%20(2).jpg?width=1200",
+   "alt": "مناظر جبلية وغابات في عين دراهم",
+   "intro": "تقع عين دراهم في ولاية جندوبة بالشمال الغربي التونسي، وتشتهر بطبيعتها الجبلية وغاباتها وأجوائها الباردة نسبيًا شتاءً.",
+   "sections": [
+    [
+     "ماذا تكتشف؟",
+     "استمتع بمشاهد الغابات والتلال والقرى المحيطة، واكتشف طبيعة المنطقة في جولة هادئة."
+    ],
+    [
+     "أفضل الأجواء",
+     "تتغير المناظر حسب الموسم؛ الشتاء قد يكون باردًا وممطرًا، لذلك تحقق من الطقس قبل الانطلاق."
+    ],
+    [
+     "نصيحة للزيارة",
+     "قد السيارة بحذر على الطرق الجبلية، وخذ معك ملابس مناسبة للبرد."
+    ]
+   ],
+   "tags": [
+    "غابات",
+    "جبال",
+    "جندوبة"
+   ]
+  },
+  "tataouine": {
+   "kind": "مدينة تونسية",
+   "name": "تطاوين",
+   "label": "سحر الجنوب",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Chenini18.jpg?width=1200",
+   "alt": "قرية شنني الجبلية في منطقة تطاوين",
+   "intro": "تشتهر ولاية تطاوين بمشاهد الجنوب الصحراوية والقصور والقرى الجبلية، ومن أشهر معالمها قرية شنني والقصور المحيطة بها.",
+   "sections": [
+    [
+     "ماذا تكتشف؟",
+     "استكشف القرى الجبلية والقصور التقليدية مثل شنني، وتعرّف على العمارة المحلية المتكيفة مع البيئة."
+    ],
+    [
+     "نصيحة للزيارة",
+     "المسافات بين المعالم قد تكون طويلة؛ خطط للنقل والماء والوقاية من الشمس."
+    ],
+    [
+     "احترام المكان",
+     "استأذن السكان قبل تصوير الأشخاص أو الممتلكات الخاصة."
+    ]
+   ],
+   "tags": [
+    "الجنوب التونسي",
+    "قصور",
+    "تراث"
+   ]
+  },
+  "mechouia": {
+   "kind": "من المطبخ التونسي",
+   "name": "السلطة المشوية",
+   "label": "نكهة الفحم وزيت الزيتون",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B3%D9%84%D8%B7%D8%A9%20%D9%85%D8%B4%D9%88%D9%8A%D8%A9%20%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9.JPG?width=1200",
+   "alt": "سلطة مشوية تونسية",
+   "intro": "السلطة المشوية من المقبلات التونسية المعروفة، تُحضّر عادة بشواء الفلفل والطماطم والبصل ثم تقطيعها أو هرسها وتتبيلها بزيت الزيتون والثوم والتوابل.",
+   "sections": [
+    [
+     "المكونات الشائعة",
+     "فلفل وطماطم وبصل مشوي، مع الثوم والملح والكروية أو الكمون حسب الوصفة."
+    ],
+    [
+     "طريقة التقديم",
+     "تُقدّم غالبًا باردة أو بدرجة حرارة الغرفة، وقد تزيّن بالتونة أو البيض والزيتون."
+    ],
+    [
+     "ما الذي يميزها؟",
+     "طعم الخضار المشوية مع زيت الزيتون، وتختلف درجة الحرارة والتتبيلة حسب العائلة."
+    ]
+   ],
+   "tags": [
+    "مقبلات",
+    "خضار مشوية",
+    "مطبخ تونسي"
+   ]
+  },
+  "harissa": {
+   "kind": "من المطبخ التونسي",
+   "name": "الهريسة العربي",
+   "label": "حرارة تونس الأصيلة",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%87%D8%B1%D9%8A%D8%B3%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A%20%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9.jpg?width=1200",
+   "alt": "هريسة تونسية",
+   "intro": "الهريسة التونسية معجون حار يُحضّر أساسًا من الفلفل الأحمر المجفف، ويُنكّه عادة بالثوم والملح والكروية أو التوابل المحلية. تُستخدم في الأطباق أو تُقدّم جانبًا مع زيت الزيتون.",
+   "sections": [
+    [
+     "المكونات المعتادة",
+     "فلفل أحمر مجفف وثوم وملح وزيت زيتون وتوابل، مع اختلاف الوصفات بين البيوت والمنتجين."
+    ],
+    [
+     "كيف تُستخدم؟",
+     "تضاف بكمية صغيرة إلى اللبلابي والكسكسي والسندويتشات والصلصات."
+    ],
+    [
+     "نصيحة",
+     "الهريسة قد تكون شديدة الحرارة؛ أضفها تدريجيًا حسب ذوقك."
+    ]
+   ],
+   "tags": [
+    "فلفل أحمر",
+    "مكوّن تونسي",
+    "حار"
+   ]
+  },
+  "tabouna": {
+   "kind": "من المطبخ التونسي",
+   "name": "خبز الطابونة",
+   "label": "خبز تقليدي تونسي",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pain%20Tabouna%2C%20Lamta%20Tunisie%2C%20mai%202013.jpg?width=1200",
+   "alt": "خبز الطابونة التونسي",
+   "intro": "خبز الطابونة خبز تونسي تقليدي ارتبط باسم الفرن الذي يُخبز فيه. يتميز عادة بقشرة محمّرة ورائحة خبز طازج، وتختلف شكله ومكوناته قليلًا حسب المنطقة والوصفة.",
+   "sections": [
+    [
+     "طريقة الخَبز",
+     "يُخبز تقليديًا في فرن طابونة ساخن، ما يمنحه قوامًا ونكهة مميزين."
+    ],
+    [
+     "كيف يُقدّم؟",
+     "يؤكل مع زيت الزيتون والهريسة، أو يُستخدم للسندويتشات ومرافقة الأطباق التونسية."
+    ],
+    [
+     "معلومة",
+     "توجد صور توثيقية لخبز الطابونة وأفرانه في مجموعات صور تراث المطبخ التونسي."
+    ]
+   ],
+   "tags": [
+    "خبز تقليدي",
+    "فرن طابونة",
+    "تراث غذائي"
+   ]
+  },
+  "esperance": {
+   "kind": "كرة القدم التونسية",
+   "name": "الترجي الرياضي التونسي",
+   "label": "تأسس سنة 1919",
+   "img": "https://assets.footylogos.com/logos/esperance-sportive-de-tunis/esperance-sportive-de-tunis-logo-footylogos.svg",
+   "alt": "شعار الترجي الرياضي التونسي",
+   "intro": "الترجي الرياضي التونسي من أبرز الأندية التونسية، تأسس عام 1919 وتُعرف ألوانه التقليدية بالأحمر والأصفر.",
+   "sections": [
+    [
+     "المدينة",
+     "تونس العاصمة."
+    ],
+    [
+     "الألوان",
+     "الأحمر والأصفر."
+    ],
+    [
+     "معلومة",
+     "للتفاصيل الحديثة حول الفريق والمباريات، راجع الموقع الرسمي للنادي أو الجامعة التونسية لكرة القدم."
+    ]
+   ],
+   "tags": [
+    "تونس",
+    "أحمر وأصفر",
+    "كرة قدم"
+   ]
+  },
+  "club-africain": {
+   "kind": "كرة القدم التونسية",
+   "name": "النادي الإفريقي",
+   "label": "نادي عريق من العاصمة",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Club%20Africain%20officiel.png?width=900",
+   "alt": "شعار النادي الإفريقي",
+   "intro": "النادي الإفريقي من الأندية التاريخية في تونس، ويقع مقره بالعاصمة وتُعرف ألوانه التقليدية بالأحمر والأبيض.",
+   "sections": [
+    [
+     "المدينة",
+     "تونس العاصمة."
+    ],
+    [
+     "الألوان",
+     "الأحمر والأبيض."
+    ],
+    [
+     "معلومة",
+     "تُعد جماهيره جزءًا بارزًا من ثقافة كرة القدم التونسية."
+    ]
+   ],
+   "tags": [
+    "تونس",
+    "أحمر وأبيض",
+    "كرة قدم"
+   ]
+  },
+  "etoile": {
+   "kind": "كرة القدم التونسية",
+   "name": "النجم الرياضي الساحلي",
+   "label": "نادي سوسة",
+   "img": "https://assets.footylogos.com/logos/etoile-sportive-du-sahel/etoile-sportive-du-sahel-logo-footylogos.svg",
+   "alt": "شعار النجم الرياضي الساحلي",
+   "intro": "النجم الرياضي الساحلي نادٍ تأسس سنة 1925 ومقره سوسة، وله حضور بارز في كرة القدم التونسية والإفريقية.",
+   "sections": [
+    [
+     "المدينة",
+     "سوسة."
+    ],
+    [
+     "تاريخ التأسيس",
+     "1925."
+    ],
+    [
+     "معلومة",
+     "يمكن متابعة أخباره وبياناته الحديثة عبر قنوات النادي الرسمية."
+    ]
+   ],
+   "tags": [
+    "سوسة",
+    "الساحل",
+    "كرة قدم"
+   ]
+  },
+  "css": {
+   "kind": "كرة القدم التونسية",
+   "name": "النادي الرياضي الصفاقسي",
+   "label": "نادي صفاقس",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Club%20Sportif%20Sfaxien.png?width=900",
+   "alt": "شعار النادي الرياضي الصفاقسي",
+   "intro": "النادي الرياضي الصفاقسي أحد الأندية المعروفة في تونس، ومقره مدينة صفاقس، ويرتبط تقليديًا باللونين الأبيض والأسود.",
+   "sections": [
+    [
+     "المدينة",
+     "صفاقس."
+    ],
+    [
+     "الألوان",
+     "الأبيض والأسود."
+    ],
+    [
+     "معلومة",
+     "للحصول على أخبار حديثة، راجع الموقع الرسمي للنادي أو الجامعة التونسية لكرة القدم."
+    ]
+   ],
+   "tags": [
+    "صفاقس",
+    "أبيض وأسود",
+    "كرة قدم"
+   ]
+  }
+ },
+ "gallery": {
+  "tunis": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tunis%20Medina.jpg?width=1200",
+    "أزقة المدينة العتيقة",
+    "صورة فوتوغرافية لأزقة المدينة العتيقة في تونس."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20El%20Bhar%2C%20Tunis.jpg?width=1200",
+    "باب البحر",
+    "بوابة تاريخية تفصل بين المدينة العتيقة والمدينة الأوروبية."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20El%20Bhar%20-%20Tunis.jpg?width=1200",
+    "باب فرنسا",
+    "منظر فوتوغرافي لمعْلم باب البحر في العاصمة."
+   ]
+  ],
+  "sousse": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Sousse%20medina.jpg?width=1200",
+    "المدينة العتيقة",
+    "منظر فوق المدينة العتيقة من جهة الرباط."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Medina%20of%20Sousse%2C%20Sousse%20Governorate%2C%20Tunisia%2C%20January%202024%20-%20Ribat%20Fortress.jpg?width=1200",
+    "رباط سوسة",
+    "صورة فوتوغرافية للرباط التاريخي في سوسة."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Medina%20of%20Sousse%2C%20Sousse%20Governorate%2C%20Tunisia%2C%20January%202024%20-%20Fortress%20Ribat.jpg?width=1200",
+    "أسوار الرباط",
+    "تفاصيل من الحصن التاريخي في المدينة."
+   ]
+  ],
+  "kairouan": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Mosque%20of%20Kairouan%2C%20Tunisia.jpg?width=1200",
+    "جامع عقبة بن نافع",
+    "الواجهة الجنوبية لجامع القيروان الكبير."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Mosque%20of%20Kairouan%20-%20view%20from%20above.jpg?width=1200",
+    "الجامع من الأعلى",
+    "منظر علوي للجامع الكبير في القيروان."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Mosque%20of%20Kairouan%2C%20eastern%20portico%20of%20the%20courtyard.jpg?width=1200",
+    "أروقة الصحن",
+    "أعمدة وأروقة صحن جامع عقبة بن نافع."
+   ]
+  ],
+  "djerba": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Plage%20%C3%A0%20Djerba.jpg?width=1200",
+    "شاطئ جربة",
+    "صورة فوتوغرافية لشاطئ في جزيرة جربة."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Beach%20at%20Djerba.jpg?width=1200",
+    "الرمال والبحر",
+    "مشهد شاطئي في جربة."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Djerba%20plage.jpg?width=1200",
+    "ساحل الجزيرة",
+    "صورة أخرى لساحل جربة."
+   ]
+  ],
+  "hammamet": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Hammamet%20Beach.jpg?width=1200",
+    "شاطئ الحمامات",
+    "شاطئ الحمامات في فصل الشتاء."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Beach%20in%20Hammamet.jpg?width=1200",
+    "شاطئ الحمامات صيفًا",
+    "صورة لشاطئ الحمامات في صباح صيفي."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Hammamet%20main%20beach.jpg?width=1200",
+    "الشاطئ الرئيسي",
+    "مشهد للشاطئ الرئيسي في الحمامات."
+   ]
+  ],
+  "sidi": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Sidi%20Bou%20Said%2C%20Tunisia%2C%2019%20March%202018%20DSC%208022.jpg?width=1200",
+    "سيدي بوسعيد وإطلالة الخليج",
+    "مشهد فوتوغرافي للقرية وإطلالتها البحرية."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/View%20from%20Sidi%20Bou%20Said.JPG?width=1200",
+    "خليج تونس من الأعلى",
+    "إطلالة على خليج تونس من سيدي بوسعيد."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Sidi%20bou%20said%20port.jpg?width=1200",
+    "ميناء سيدي بوسعيد",
+    "مشهد بانورامي للميناء والخليج."
+   ]
+  ],
+  "djerba-beach": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Plage%20%C3%A0%20Djerba.jpg?width=1200",
+    "شاطئ جربة",
+    "شاطئ من شواطئ الجزيرة."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Beach%20at%20Djerba.jpg?width=1200",
+    "الرمال الساحلية",
+    "مشهد شاطئي من جربة."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Djerba%20plage.jpg?width=1200",
+    "مياه المتوسط",
+    "ساحل جربة ومياهه."
+   ]
+  ],
+  "bizerte": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20port%20of%20Bizerte.jpg?width=1200",
+    "الميناء القديم",
+    "منظر للميناء القديم في بنزرت."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/The%20old%20port%20of%20Bizerte%2001.jpg?width=1200",
+    "قوارب الميناء",
+    "صورة فوتوغرافية للميناء القديم."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Bizerte%20port.jpg?width=1200",
+    "مدخل الميناء",
+    "مدخل الميناء القديم قرب القصبة."
+   ]
+  ],
+  "couscous": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tunisian%20Couscous.jpg?width=1200",
+    "الكسكسي التونسي",
+    "طبق كسكسي تونسي تقليدي."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tunisian%20couscous.jpg?width=1200",
+    "كسكسي بالدجاج",
+    "صورة طبق كسكسي تونسي بالدجاج."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tunisian%20Couscous%20Mhakkek.JPG?width=1200",
+    "كسكسي محكّك",
+    "نوع تونسي من الكسكسي."
+   ]
+  ],
+  "brik": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tunisian%20brik%20or%20birik.jpg?width=1200",
+    "البريك التونسي",
+    "صورة للبريك التونسي المحشو."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tunisian%20Briks.JPG?width=1200",
+    "بريك على الطريقة التونسية",
+    "صورة لبريك تونسي من إعداد مصوّر مستقل."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Brik%20photo%201%20%D8%A8%D8%B1%D9%8A%D9%83.jpg?width=1200",
+    "البريك",
+    "صورة فوتوغرافية لطبق البريك في تونس."
+   ]
+  ],
+  "lablabi": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Lablebi%20Tunisian%20dish.jpg?width=1200",
+    "اللبلابي التونسي",
+    "صورة موثقة لطبق اللبلابي التونسي."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Lablabi%201.JPG?width=1200",
+    "اللبلابي بالحمص",
+    "طبق لبلابي تونسي بالحمص والتوابل."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Lablabi%203.JPG?width=1200",
+    "اللبلابي التقليدي",
+    "صورة أخرى لطبق اللبلابي التونسي."
+   ]
+  ],
+  "tajine": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B7%D8%A7%D8%AC%D9%8A%D9%86%20%D8%AA%D9%88%D9%86%D8%B3%D9%8A%20%D8%A8%D8%A7%D9%84%D9%84%D8%AD%D9%85.jpg?width=1200",
+    "الطاجين التونسي باللحم",
+    "طاجين تونسي باللحم والبيض والبقدونس."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tajine%20tunisien.JPG?width=1200",
+    "الطاجين التونسي المخبوز",
+    "صورة ثانية لطاجين تونسي مخبوز."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B7%D8%A7%D8%AC%D9%8A%D9%86%20%D8%AA%D9%88%D9%86%D8%B3%D9%8A.JPG?width=1200",
+    "طاجين تونسي تقليدي",
+    "طبق طاجين تونسي مصوّر."
+   ]
+  ],
+  "ain-draham": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Ai%2011%20(2).jpg?width=1200",
+    "مشاهد عين دراهم",
+    "صورة فوتوغرافية من مدينة عين دراهم."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Ai%2015.jpg?width=1200",
+    "الطبيعة الجبلية",
+    "مناظر طبيعية في منطقة عين دراهم."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Ai%2016.jpg?width=1200",
+    "خضرة الشمال الغربي",
+    "مشهد من مجموعة صور عين دراهم."
+   ]
+  ],
+  "tataouine": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Chenini18.jpg?width=1200",
+    "قرية شنني",
+    "قرية جبلية في ولاية تطاوين."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Chenini%208583.jpg?width=1200",
+    "العمارة الجبلية",
+    "منازل تقليدية في قرية شنني."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Ksar%20Chenini%20016.jpg?width=1200",
+    "قصر شنني",
+    "معلم من القصور التقليدية في الجنوب التونسي."
+   ]
+  ],
+  "mechouia": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B3%D9%84%D8%B7%D8%A9%20%D9%85%D8%B4%D9%88%D9%8A%D8%A9%20%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9.JPG?width=1200",
+    "السلطة المشوية",
+    "طبق تونسي من الخضار المشوية."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Salade%20Mechouia%20au%20thon.jpg?width=1200",
+    "سلطة مشوية بالتونة",
+    "نسخة مزينة بالتونة."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Pr%C3%A9paration%20de%20la%20salade%20mechouia%20sur%20feu%2C%20Tunisie%202025%20(01).jpg?width=1200",
+    "شواء الخضار",
+    "صورة توثّق تحضير السلطة المشوية."
+   ]
+  ],
+  "harissa": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%87%D8%B1%D9%8A%D8%B3%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A%20%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9.jpg?width=1200",
+    "الهريسة العربي الدياري",
+    "صورة موثقة للهريسة العربية التونسية."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Harissa%20in%20a%20jar%20(vertical).jpg?width=1200",
+    "الهريسة في وعاء",
+    "صورة للهريسة كمعجون فلفل حار."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Amazigh%20tunisian%20woman%20prepering%20hot%20red%20pepper%20to%20make%20Harrisa.jpg?width=1200",
+    "تحضير الفلفل للهريسة",
+    "صورة توثق تحضير الفلفل الأحمر للهريسة."
+   ]
+  ],
+  "tabouna": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Pain%20Tabouna%2C%20Lamta%20Tunisie%2C%20mai%202013.jpg?width=1200",
+    "خبز الطابونة",
+    "خبز تقليدي تونسي من لَمطة."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tabouna%20bread%20Kairouan.jpg?width=1200",
+    "طابونة القيروان",
+    "خبز طابونة مصوّر في القيروان."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tabouna%20oven.JPG?width=1200",
+    "فرن الطابونة",
+    "فرن تقليدي يُستخدم لخبز الطابونة."
+   ]
+  ],
+  "esperance": [
+   [
+    "https://assets.footylogos.com/logos/esperance-sportive-de-tunis/esperance-sportive-de-tunis-logo-footylogos.svg",
+    "الشعار الحالي للترجي",
+    "شعار النادي بالألوان الرسمية."
+   ]
+  ],
+  "club-africain": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Club%20Africain%20officiel.png?width=1200",
+    "شعار النادي الإفريقي",
+    "شعار النادي."
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Club%20africain.logo.png?width=1200",
+    "شعار تاريخي",
+    "نسخة متاحة من شعار النادي."
+   ]
+  ],
+  "etoile": [
+   [
+    "https://assets.footylogos.com/logos/etoile-sportive-du-sahel/etoile-sportive-du-sahel-logo-footylogos.svg",
+    "الشعار الحالي للنجم الساحلي",
+    "شعار النادي بالألوان الرسمية."
+   ]
+  ],
+  "css": [
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Club%20Sportif%20Sfaxien.png?width=1200",
+    "شعار النادي الصفاقسي",
+    "شعار النادي."
+   ]
+  ]
+ }
+}
